@@ -1,0 +1,29 @@
+[
+    {
+        "name":"John Smith",
+        "job":"Frontend Developer",
+        "description":"Loves React, HTML and CSS.",
+        "image":"images/john.png"
+    },
+
+    {
+        "name":"Sarah Lee",
+        "job":"UI Designer",
+        "description":"Creates beautiful interfaces using Figma.",
+        "image":"images/sarah.png"
+    },
+
+    {
+        "name":"Michael Kim",
+        "job":"Data Analyst",
+        "description":"Works with Python, SQL and Power BI.",
+        "image":"images/michael.png"
+    },
+
+    {
+        "name":"Emma Brown",
+        "job":"Backend Developer",
+        "description":"Builds REST APIs using Node.js and MongoDB.",
+        "image":"images/emma.png"
+    }
+]
